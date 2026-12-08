@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>どうぶつ図鑑</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ヘッダー・ナビゲーション -->
+    <header>
+        <div class="header-container">
+            <h1>🐾 どうぶつ図鑑</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#" class="nav-link active" data-page="home">ホーム</a></li>
+                    <li><a href="#" class="nav-link" data-page="list">動物一覧</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- メインコンテンツ領域 -->
+    <main>
+        <!-- ① トップページ -->
+        <section id="home-page" class="page active-page">
+            <div class="hero">
+                <h2>ようこそ、どうぶつ図鑑へ！</h2>
+                <p>さまざまな動物たちの特徴や生態を楽しく学べるサイトです。</p>
+                <button class="btn" id="to-list-btn">動物一覧を見る</button>
+            </div>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>🔍 かんたん検索</h3>
+                    <p>名前やカテゴリーですぐに動物を探せます。</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📱 スマホ対応</h3>
+                    <p>パソコンでもスマートフォンでも見やすいデザインです。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ② 動物一覧ページ -->
+        <section id="list-page" class="page">
+            <h2>動物一覧</h2>
+            
+            <!-- 検索・絞り込みコントロール -->
+            <div class="controls">
+                <input type="text" id="search-input" placeholder="動物名で検索（例: いぬ）">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">すべて</button>
+                    <button class="filter-btn" data-category="pet">ペット</button>
+                    <button class="filter-btn" data-category="wild">野生の動物</button>
+                </div>
+            </div>
+
+            <!-- 動物カード表示エリア -->
+            <div class="animal-grid" id="animal-grid">
+                <!-- JavaScriptで自動生成されます -->
+            </div>
+        </section>
+
+        <!-- ③ 動物の詳細情報ページ -->
+        <section id="detail-page" class="page">
+            <button class="back-btn" id="back-to-list-btn">← 一覧に戻る</button>
+            <div class="detail-container" id="detail-container">
+                <!-- JavaScriptで動的に詳細内容が挿入されます -->
+            </div>
+        </section>
+    </main>
+
+    <!-- フッター -->
+    <footer>
+        <p>&copy; 2026 どうぶつ図鑑 All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
